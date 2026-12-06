@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marché de Noël du lycée Le Renouveau, jeudi 10 décembre</title>
+<meta name="description" content="Jeudi 10 décembre, de 10 h à 19 h, au lycée Le Renouveau à Saint-Genest-Lerpt : sablés de Noël à personnaliser sur place. 1,50 € le sablé, 6 € les 4.">
+<meta property="og:title" content="Marché de Noël du lycée Le Renouveau">
+<meta property="og:description" content="Jeudi 10 décembre, 10 h à 19 h. Sablés de Noël à personnaliser : 1,50 € le sablé, 6 € les 4.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8f6;--fg:#10211a;--mut:#4d6157;--surf:#fff;--line:#d3ddd7;--nav:rgba(245,248,246,.8);
+--pine:#0f3b2e;--cran:#b32439;--gold:#e8c27a;--mint:#7fd1ae;--sky:#7fb5ea;--snow:#f3f7f4;
+--serif:'Fraunces',Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1a14;--fg:#eef3ef;--mut:#a5b8ad;--surf:#12291f;--line:#244236;--nav:rgba(10,26,20,.8)}}
+:root[data-theme="dark"]{--bg:#0a1a14;--fg:#eef3ef;--mut:#a5b8ad;--surf:#12291f;--line:#244236;--nav:rgba(10,26,20,.8)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--nav);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+a{color:inherit}:focus-visible{outline:3px solid var(--cran);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:19;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 1.25rem;background:var(--nav);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav b{font:800 1.05rem var(--serif)}nav div{display:flex;gap:1.25rem;font-size:.95rem}
+nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--fg)}
+.wrap{max-width:1100px;margin:0 auto;position:relative;z-index:1}
+section{padding:clamp(4rem,10vw,8rem) 1.25rem}
+h1,h2,h3{font-family:var(--serif);margin:0;letter-spacing:-.02em}
+.hero{background:radial-gradient(900px 520px at 85% 0%,#1f7a5c 0%,transparent 65%),radial-gradient(600px 400px at 0% 100%,#5a1a2c 0%,transparent 70%),var(--pine);color:var(--snow);overflow:hidden;position:relative;padding-top:clamp(3rem,8vw,6rem)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:center}
+.sh{position:absolute;z-index:0;will-change:transform;pointer-events:none}
+h1{font-size:clamp(3rem,10.5vw,7.6rem);line-height:.96;font-weight:800;letter-spacing:-.035em}
+.line{display:block;overflow:hidden;padding-bottom:.06em}
+.line>span{display:block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.line:nth-child(2)>span{animation-delay:.12s}
+@keyframes rise{to{transform:none}}
+.date{margin:1.6rem 0 .4rem;font:400 italic clamp(1.7rem,4.5vw,3rem)/1.1 var(--serif);color:var(--gold)}
+.lead{max-width:34ch;font-size:clamp(1.1rem,2.2vw,1.4rem);color:#d6e6dc;margin:0 0 1rem}
+.count{margin:0 0 2rem;font-weight:600}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 1.6rem;border-radius:999px;background:var(--gold);color:#2a1d05;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:scale(1.04)}
+#hc{will-change:transform;max-width:360px;margin:0 auto;width:100%}
+#hc svg{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 30px rgba(0,0,0,.35))}
+h2{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.02;font-weight:800;max-width:16ch}
+.scene{height:330vh;position:relative;background:#0f3b2e;color:#f3f7f4;transition:background .8s,color .8s}
+.scene[data-s="1"]{background:#8f1a2d;color:#fff}.scene[data-s="2"]{background:#1b6670;color:#fff}
+.pin{position:sticky;top:env(safe-area-inset-top,0px);height:100svh;max-width:1100px;margin:0 auto;padding:0 1.25rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.pin svg{width:min(100%,430px);height:auto;margin:auto;display:block;filter:drop-shadow(0 20px 28px rgba(0,0,0,.3))}
+.pin svg .ic,.pin svg .tx{opacity:0;transition:opacity .6s}
+.scene[data-s="1"] .ic,.scene[data-s="2"] .ic,.scene[data-s="2"] .tx{opacity:1}
+.caps{position:relative;height:14rem}
+.cap{position:absolute;inset:0;opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.cap h2{font-size:clamp(2rem,5vw,3.6rem);max-width:14ch}.cap p{margin:1rem 0 0;max-width:32ch;opacity:.85;font-size:1.15rem}
+.scene[data-s="0"] .c0,.scene[data-s="1"] .c1,.scene[data-s="2"] .c2{opacity:1;transform:none}
+.split{display:grid;grid-template-columns:1fr 1fr;margin-top:3rem;border-top:1px solid var(--line)}
+.opt{padding:2.2rem 2rem 0 0}.opt+.opt{padding-left:2rem;padding-right:0;border-left:1px solid var(--line)}
+h3{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;margin-bottom:.6rem}
+.opt p{color:var(--mut);max-width:38ch;margin:0}
+.band{background:var(--cran);color:#fff;text-align:center;overflow:hidden;position:relative}
+.band .big{font:800 clamp(4.5rem,20vw,15rem)/.95 var(--serif);letter-spacing:-.04em;display:flex;justify-content:center;align-items:baseline;gap:.15em;flex-wrap:wrap}
+.band .big small{font:italic 400 .22em var(--serif);color:var(--gold)}
+.band p{font-size:1.3rem;margin:1.2rem auto 0;max-width:30ch}
+#atelier{background:var(--surf);border-block:1px solid var(--line)}
+.lab{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start;margin-top:3rem}
+.stage{background:linear-gradient(160deg,color-mix(in srgb,var(--sky) 30%,var(--bg)),color-mix(in srgb,var(--mint) 28%,var(--bg)));border:1px solid var(--line);border-radius:28px;padding:2rem;display:grid;place-items:center;position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px)}
+.stage svg{width:min(100%,380px);height:auto;filter:drop-shadow(0 14px 18px rgba(0,0,0,.18))}
+.ctl{display:grid;gap:1.4rem}.ctl h3{font-size:1.1rem;font-family:var(--sans);letter-spacing:0;margin-bottom:.55rem}
+.row{display:flex;flex-wrap:wrap;gap:.55rem}
+.ob{font:inherit;color:var(--fg);min-height:44px;padding:0 1rem;border-radius:999px;border:1.5px solid var(--line);background:transparent;cursor:pointer}
+.ob[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid var(--surf);box-shadow:0 0 0 1.5px var(--line);cursor:pointer;padding:0}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 3px var(--fg)}
+.ctl input{font:inherit;color:var(--fg);width:100%;min-height:48px;padding:0 1rem;border-radius:14px;border:1.5px solid var(--line);background:var(--bg)}
+#sum{color:var(--mut);margin:0;font-size:.98rem}
+dl{display:grid;grid-template-columns:auto 1fr;gap:1rem 2.5rem;margin:3rem 0 0;max-width:680px}
+dt{font:800 1.3rem var(--serif)}dd{margin:0;color:var(--mut);align-self:center}
+.more{max-width:52ch;color:var(--mut);font-size:1.2rem;margin:1.6rem 0 0}
+footer{background:var(--pine);color:#d6e6dc;padding:2.5rem 1.25rem;font-size:.95rem}
+.hero{padding-bottom:7rem}
+.sheet{position:relative;background:var(--bg);border-radius:36px 36px 0 0;margin-top:-36px;box-shadow:0 -24px 50px rgba(0,0,0,.22)}
+.band.sheet{background:var(--cran)}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem}.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}.btn[hidden]{display:none}
+.split{gap:1.5rem;border-top:0}
+.opt,.opt+.opt{background:var(--surf);border:1px solid var(--line);border-radius:26px;padding:2rem;box-shadow:0 26px 40px -24px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.06);transition:transform .25s,box-shadow .25s}
+.opt:hover{transform:translateY(-6px);box-shadow:0 34px 50px -24px rgba(0,0,0,.4),0 2px 6px rgba(0,0,0,.06)}
+.stage{box-shadow:0 34px 60px -24px rgba(0,0,0,.4),0 8px 20px rgba(0,0,0,.1),inset 0 1px 0 rgba(255,255,255,.5);transition:transform .15s}
+.price.sheet{background:var(--gold);color:#2a1d05}.price h2{max-width:14ch}
+.pr{display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:1rem;margin-top:3rem}
+.ch{background:rgba(255,255,255,.45);border-radius:24px;padding:1.6rem 1.2rem;box-shadow:0 18px 30px -20px rgba(60,35,0,.5),inset 0 1px 0 rgba(255,255,255,.6)}
+.ch b,.pack b{display:block;font:800 clamp(2rem,5vw,3.4rem)/1 var(--serif)}.ch span{display:block;margin-top:.4rem}
+.pack{background:#2a1d05;color:var(--gold);border-radius:24px;padding:1.6rem;text-decoration:none;box-shadow:0 30px 40px -20px rgba(40,20,0,.7);transition:transform .25s}
+.pack:hover{transform:translateY(-6px)}.pack b{font-size:clamp(3rem,7vw,5.2rem)}.pack em{display:block;margin-top:.8rem;font-style:normal;color:#f3e3b8}
+#pack{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.slot{aspect-ratio:1;border-radius:16px;border:2px dashed var(--line);display:grid;place-items:center;background:transparent;padding:6px}
+button.slot{cursor:pointer;border:1.5px solid var(--line);background:var(--bg);box-shadow:0 8px 14px -8px rgba(0,0,0,.35)}.slot svg{width:100%;height:auto}
+#pk{margin:0;color:var(--mut)}.btn:disabled{opacity:.5;cursor:default;transform:none}#add{justify-self:start}
+.share{margin-top:3rem;max-width:680px}.share h3{font-size:1.5rem}.share .row{margin-top:1rem}
+.share input{font:inherit;color:var(--fg);width:100%;min-height:48px;padding:0 1rem;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);margin-top:.9rem}
+a.ob{display:inline-flex;align-items:center;text-decoration:none}#cpm{color:var(--mut);margin:.6rem 0 0;min-height:1.6em}
+@media (max-width:760px){
+.hero .wrap,.lab,.split,.pin{grid-template-columns:1fr}
+#hc{max-width:230px;order:-1;margin:0 0 0 -10px}
+.pin{align-content:center;gap:1rem}.pin svg{width:min(62%,250px)}.caps{height:13rem}
+.opt,.opt+.opt{padding:1.6rem}
+.stage{position:static}nav div{gap:.9rem}.pr{grid-template-columns:repeat(2,1fr)}.pack{grid-column:1/-1}.ch{padding:1.1rem .8rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.line>span{transform:none;animation:none}.btn,.scene,.cap,.pin svg .ic,.pin svg .tx{transition:none}}
+</style>
+</head>
+<body>
+<nav><b>Marché de Noël</b><div><a href="#sables">Sablés</a><a href="#tarifs">Prix</a><a href="#atelier">Atelier</a><a href="#infos">Infos</a></div></nav>
+
+<header class="hero">
+  <i class="sh" data-v=".25" style="width:150px;height:150px;border-radius:50%;background:var(--cran);top:8%;left:46%;opacity:.85"></i>
+  <i class="sh" data-v=".7" style="width:260px;height:260px;border-radius:50%;background:var(--sky);filter:blur(10px);opacity:.28;bottom:-90px;left:30%"></i>
+  <i class="sh" data-v="-.5" style="width:26px;height:26px;border-radius:50%;background:var(--gold);top:30%;left:38%"></i>
+  <i class="sh" data-v="-.15" style="width:90px;height:90px;background:var(--gold);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);top:62%;left:4%"></i>
+  <i class="sh" data-v=".35" style="width:110px;height:110px;border-radius:50%;border:14px solid var(--mint);top:70%;right:8%;opacity:.8"></i>
+  <i class="sh" data-v="-.3" style="width:70px;height:70px;border-radius:18px;background:var(--sky);top:14%;right:6%;transform:rotate(18deg);opacity:.8"></i>
+  <div class="wrap">
+    <div>
+      <h1><span class="line"><span>Noël s’invite</span></span><span class="line"><span>au lycée.</span></span></h1>
+      <p class="date">Jeudi 10 décembre, de 10 h à 19 h</p>
+      <p class="lead">Marché de Noël du lycée Le Renouveau, à Saint-Genest-Lerpt. Des sablés à emporter ou à personnaliser sur place, 1,50 € le sablé, 6 € les 4.</p>
+      <p class="count" id="count"></p>
+      <div class="cta"><a class="btn" href="#atelier">Dessiner mon sablé</a><a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=March%C3%A9+de+No%C3%ABl+du+lyc%C3%A9e+Le+Renouveau&amp;dates=20261210T100000/20261210T190000&amp;ctz=Europe/Paris&amp;location=Lyc%C3%A9e+Le+Renouveau,+Saint-Genest-Lerpt" target="_blank" rel="noopener">Ajouter à mon agenda</a></div>
+    </div>
+    <div id="hc"></div>
+  </div>
+</header>
+
+<div class="scene" id="sables" data-s="0">
+  <div class="pin">
+    <div id="sc"></div>
+    <div class="caps">
+      <div class="cap c0"><h2>Une pâte beurrée, cuite à point.</h2><p>Des sablés préparés avec soin pour le marché.</p></div>
+      <div class="cap c1"><h2>Un glaçage à ton goût.</h2><p>Une forme, une couleur : chaque sablé est unique.</p></div>
+      <div class="cap c2"><h2>Ton mot, rien qu’à toi.</h2><p>Un prénom, un vœu : on l’écrit devant toi.</p></div>
+    </div>
+  </div>
+</div>
+
+<section class="sheet">
+  <div class="wrap">
+    <h2>Deux façons de se régaler.</h2>
+    <div class="split">
+      <div class="opt"><div data-c="star|1|"></div><h3>Prêts à emporter</h3><p>Des sablés déjà préparés, en sachet. Tu passes, tu choisis, tu repars avec un cadeau.</p></div>
+      <div class="opt"><div data-c="heart|0|Léa"></div><h3>Personnalisés sur place</h3><p>Choisis la forme, la pâte, le glaçage et un mot : le sablé est décoré devant toi.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet price" id="tarifs">
+  <div class="wrap">
+    <h2>Des prix doux, comme Noël.</h2>
+    <div class="pr">
+      <div class="ch"><b>1,50 €</b><span>1 sablé</span></div>
+      <div class="ch"><b>3 €</b><span>2 sablés</span></div>
+      <a class="pack" href="#atelier"><b>6 €</b><span>le pack de 4 sablés</span><em>Compose le tien dans l’atelier</em></a>
+    </div>
+  </div>
+</section>
+
+<section class="band sheet">
+  <i class="sh" data-v=".2" style="width:200px;height:200px;border-radius:50%;background:var(--gold);opacity:.18;top:-40px;left:-40px"></i>
+  <i class="sh" data-v="-.2" style="width:160px;height:160px;border-radius:50%;border:22px solid #fff;opacity:.12;bottom:-30px;right:-30px"></i>
+  <div class="wrap">
+    <div class="big">10 h <small>à</small> 19 h</div>
+    <p>Le jeudi 10 décembre, passe quand tu veux : le marché reste ouvert toute la journée.</p>
+  </div>
+</section>
+
+<section id="atelier" class="sheet">
+  <div class="wrap">
+    <h2>Dessine ton sablé.</h2>
+    <div class="lab">
+      <div class="stage" id="stage"></div>
+      <div class="ctl">
+        <div><h3>Forme</h3><div class="row" id="shapes"></div></div>
+        <div><h3>Pâte</h3><div class="row" id="doughs"></div></div>
+        <div><h3>Glaçage</h3><div class="row" id="inks"></div></div>
+        <div><h3>Bordure</h3><div class="row" id="borders"></div></div>
+        <div><h3>Décors</h3><div class="row" id="tops"></div></div>
+        <div><h3>Ton message</h3><input id="msg" maxlength="10" value="Noël" aria-label="Message sur le sablé, 10 caractères maximum" autocomplete="off"></div>
+        <p id="sum"></p>
+        <button class="btn" id="add">Ajouter à mon pack</button>
+        <div id="pack"></div><p id="pk"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="infos" class="sheet">
+  <div class="wrap">
+    <h2>Et ce n’est pas tout.</h2>
+    <p class="more">Le lycée fête Noël toute la journée, avec d’autres animations. Mais le stand à ne pas manquer, c’est le nôtre : des sablés à croquer, à offrir et à personnaliser sous tes yeux.</p>
+    <dl>
+      <dt>Quand</dt><dd>Jeudi 10 décembre, de 10 h à 19 h</dd>
+      <dt>Où</dt><dd>Lycée Le Renouveau, Saint-Genest-Lerpt</dd>
+      <dt>Sablés</dt><dd>À emporter ou personnalisés sur place</dd>
+      <dt>Prix</dt><dd>1,50 € le sablé, 3 € les 2, 6 € les 4</dd>
+    </dl>
+    <p class="cta" style="margin-top:2rem"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=March%C3%A9+de+No%C3%ABl+du+lyc%C3%A9e+Le+Renouveau&amp;dates=20261210T100000/20261210T190000&amp;ctz=Europe/Paris&amp;location=Lyc%C3%A9e+Le+Renouveau,+Saint-Genest-Lerpt" target="_blank" rel="noopener">Ajouter à mon agenda</a><a class="btn" href="#partage">Partager à un ami</a></p>
+    <div class="share" id="partage">
+      <h3>Partage le marché à tes amis</h3>
+      <div class="row">
+        <a class="ob" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="ob" id="fb" target="_blank" rel="noopener">Facebook</a>
+        <a class="ob" id="ms" target="_blank" rel="noopener">SMS</a>
+        <a class="ob" id="ml" target="_blank" rel="noopener">E-mail</a>
+        <button class="ob" id="ig">Instagram</button>
+        <button class="ob" id="cp">Copier le lien</button>
+      </div>
+      <input id="lk" readonly aria-label="Lien du site">
+      <p id="cpm"></p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Marché de Noël du lycée Le Renouveau, Saint-Genest-Lerpt. Jeudi 10 décembre, de 10 h à 19 h. Venez nombreux !</div></footer>
+
+<script>
+(function(){
+var SH={star:'M50 5L61 38L96 38L68 59L79 92L50 72L21 92L32 59L4 38L39 38Z',
+tree:'M50 6L78 44H64L88 78H56V94H44V78H12L36 44H22Z',
+heart:'M50 90C10 58 6 30 28 18C40 12 50 20 50 28C50 20 60 12 72 18C94 30 90 58 50 90Z',
+man:'M50 6C58 6 63 12 63 19C63 25 59 29 56 31L82 34C88 35 90 44 84 46L62 48C62 56 64 64 72 80C75 87 68 94 62 90L50 78L38 90C32 94 25 87 28 80C36 64 38 56 38 48L16 46C10 44 12 35 18 34L44 31C41 29 37 25 37 19C37 12 42 6 50 6Z',
+bell:'M50 8C38 8 30 18 30 32C30 52 22 60 14 74H86C78 60 70 52 70 32C70 18 62 8 50 8ZM42 80a8 8 0 0 0 16 0Z',
+snow:'M34 20a16 16 0 1 0 32 0a16 16 0 1 0 -32 0ZM22 64a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z'};
+var NM={star:'Étoile',tree:'Sapin',heart:'Cœur',man:'Pain d’épices',bell:'Cloche',snow:'Bonhomme de neige'};
+var TY={star:57,tree:66,heart:55,man:45,bell:56,snow:70},CP={man:8,snow:11,tree:11,bell:12};
+var DO=[['#e6bd72','#c0903e','Nature'],['#d9a066','#a8723a','Cannelle']];
+var IN=[['#b32439','Rouge'],['#ffffff','Blanc'],['#1f7a56','Vert'],['#2b5d9b','Bleu'],['#e86a9a','Rose'],['#6b3fa0','Violet']];
+var TP={none:'Aucun',spark:'Paillettes',pearl:'Perles',star:'Étoiles'},BD={dot:'Pointillée',full:'Pleine'};
+var PT=[[30,30],[50,22],[70,30],[24,50],[44,44],[62,50],[78,52],[34,68],[54,66],[70,70],[46,84],[28,84],[60,34],[38,56],[52,52]],PC=['#ffffff','#b32439','#f7e08a'],uid=0;
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function cookie(o){
+ var s=o.shape,p=SH[s],d=DO[o.dough||0],ink=IN[o.ink||0][0],t=o.text||'',n=t.length,fs=n?Math.max(6,Math.min(CP[s]||17,86/n*1.45)):0,id='k'+(++uid),tr='transform="translate(11 11) scale(.78)"',top='';
+ if(o.top&&o.top!=='none')PT.forEach(function(q,i){var c=PC[i%3];
+  top+=o.top==='star'?'<path d="M0-3.2L.9-.9L3.2 0L.9.9L0 3.2L-.9.9L-3.2 0L-.9-.9Z" transform="translate('+q[0]+' '+q[1]+')" fill="'+c+'"/>':'<circle cx="'+q[0]+'" cy="'+q[1]+'" r="'+(o.top==='pearl'?2.6:1.3)+'" fill="'+c+'"/>'});
+ return '<svg viewBox="0 0 100 100" role="img" aria-label="Aperçu du sablé"><defs><clipPath id="'+id+'"><path d="'+p+'" '+tr+'/></clipPath><linearGradient id="'+id+'g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient></defs>'+
+ '<path d="'+p+'" transform="translate(0 3.5)" fill="'+d[1]+'"/><path d="'+p+'" fill="'+d[0]+'" stroke="'+d[1]+'" stroke-width="2.5" stroke-linejoin="round"/><path d="'+p+'" fill="url(#'+id+'g)"/>'+
+ '<path class="ic" d="'+p+'" '+tr+' fill="none" stroke="'+ink+'" stroke-width="2.2" stroke-linecap="round"'+(o.border==='full'?'':' stroke-dasharray="1 4"')+'/>'+
+ '<g class="ic" clip-path="url(#'+id+')">'+top+'</g>'+
+ (n?'<text class="tx" x="50" y="'+TY[s]+'" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="'+fs+'" fill="'+ink+'">'+esc(t)+'</text>':'')+'</svg>';
+}
+function fixed(h){var d=document.createElement('div');d.innerHTML=h;var v=d.firstChild;v.removeAttribute('class');[].forEach.call(v.querySelectorAll('.ic,.tx'),function(e){e.style.opacity=1});return v.outerHTML}
+[].forEach.call(document.querySelectorAll('[data-c]'),function(el){var a=el.dataset.c.split('|');el.innerHTML=fixed(cookie({shape:a[0],ink:+a[1]===1?1:0,text:a[2],top:a[2]?'none':'pearl'}));var s=el.firstChild;s.style.cssText='width:84px;height:84px;margin-bottom:1rem'});
+var hc=document.getElementById('hc');hc.innerHTML=fixed(cookie({shape:'star',ink:1,text:'10 déc.',top:'spark'}));
+document.getElementById('sc').innerHTML=cookie({shape:'star',ink:0,text:'Léa',top:'pearl',border:'full'});
+var st={shape:'star',dough:0,ink:0,border:'dot',top:'none',text:'Noël'},stage=document.getElementById('stage'),sum=document.getElementById('sum');
+function mk(box,items,key,sw){var el=document.getElementById(box);Object.keys(items).forEach(function(k){var b=document.createElement('button');b.dataset.k=k;if(sw){b.className='sw';b.style.background=items[k][0];b.setAttribute('aria-label','Glaçage '+items[k][1].toLowerCase())}else{b.className='ob';b.textContent=items[k]}b.onclick=function(){st[key]=sw?+k:k;draw()};el.appendChild(b)})}
+mk('shapes',NM,'shape');mk('borders',BD,'border');mk('tops',TP,'top');mk('inks',IN,'ink',1);
+mk('doughs',DO.map(function(d){return d[2]}),'dough');
+function press(box,key){[].forEach.call(document.querySelectorAll('#'+box+' button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.k)===String(st[key]))})}
+function draw(){
+ var o=Object.assign({},st);stage.innerHTML=fixed(cookie(o));
+ sum.textContent=NM[st.shape]+', pâte '+DO[st.dough][2].toLowerCase()+', glaçage '+IN[st.ink][1].toLowerCase()+', bordure '+BD[st.border].toLowerCase()+', décors : '+TP[st.top].toLowerCase()+(st.text?', « '+st.text+' ».':', sans message.');
+ press('shapes','shape');press('doughs','dough');press('inks','ink');press('borders','border');press('tops','top');
+}
+document.getElementById('msg').addEventListener('input',function(e){st.text=e.target.value;draw()});draw();
+var pack=[],tray=document.getElementById('pack'),pk=document.getElementById('pk'),add=document.getElementById('add');
+function rp(){tray.innerHTML='';for(var i=0;i<4;i++){var o=pack[i],el;if(o){el=document.createElement('button');el.className='slot';el.setAttribute('aria-label','Retirer ce sablé du pack');el.innerHTML=fixed(cookie(o));(function(j){el.onclick=function(){pack.splice(j,1);rp()}})(i)}else{el=document.createElement('span');el.className='slot'}tray.appendChild(el)}
+var n=pack.length;add.disabled=n>=4;pk.textContent=n===0?'Compose ton pack de 4 sablés : 6 €.':n<4?n+' sur 4. Encore '+(4-n)+' pour le pack à 6 €.':'Ton pack est prêt : 4 sablés pour 6 €. Montre-le au stand le 10 décembre !'}
+add.onclick=function(){if(pack.length<4){pack.push(Object.assign({},st));rp()}};rp();
+var t=new Date(2026,11,10),n=new Date(),d=Math.round((t-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+document.getElementById('count').textContent=d>1?'Plus que '+d+' jours.':d===1?'C’est demain !':d===0?'C’est aujourd’hui !':'Rendez-vous l’an prochain.';
+var sc=document.getElementById('sables'),shs=[].slice.call(document.querySelectorAll('.sh')),calm=matchMedia('(prefers-reduced-motion: reduce)').matches,tick=false;
+function upd(){var r=sc.getBoundingClientRect(),h=sc.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/h));sc.dataset.s=Math.min(2,Math.floor(p*3));
+ if(!calm){var y=Math.min(scrollY,700);hc.style.transform='rotate('+(y*.08)+'deg) scale('+(1+y/900)+')';
+ shs.forEach(function(e){var b=e.getBoundingClientRect(),m=(b.top+b.height/2-innerHeight/2)*(+e.dataset.v);e.style.translate='0 '+m+'px'})}tick=false}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
+if(!calm&&matchMedia('(pointer:fine)').matches){var stg=document.getElementById('stage'),hs=hc.firstChild;
+addEventListener('pointermove',function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;hs.style.transform='perspective(700px) rotateY('+(x*18)+'deg) rotateX('+(-y*18)+'deg)';
+var r=stg.getBoundingClientRect();stg.style.transform=(e.clientY>r.top-60&&e.clientY<r.bottom+60)?'perspective(900px) rotateY('+(((e.clientX-r.left)/r.width-.5)*10)+'deg) rotateX('+(-((e.clientY-r.top)/r.height-.5)*10)+'deg)':''})}
+var U=(self===top&&/^https?:/.test(location.protocol))?location.href.split('#')[0]:'https://claude.ai/artifact/6ZjKDo7AdUQqk4QNReCz17',M='Marché de Noël du lycée Le Renouveau, jeudi 10 décembre de 10 h à 19 h : des sablés à personnaliser ! ',q=encodeURIComponent;
+document.getElementById('wa').href='https://wa.me/?text='+q(M+U);
+document.getElementById('fb').href='https://www.facebook.com/sharer/sharer.php?u='+q(U);
+document.getElementById('ms').href='sms:?&body='+q(M+U);
+document.getElementById('ml').href='mailto:?subject='+q('Marché de Noël du lycée Le Renouveau')+'&body='+q(M+U);
+var lk=document.getElementById('lk'),cm=document.getElementById('cpm');lk.value=U;
+function cp(msg){lk.focus();lk.select();var f=function(){var ok=false;try{ok=document.execCommand('copy')}catch(e){}cm.textContent=ok?msg:'Sélectionne le lien ci-dessus et copie-le.'};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(U).then(function(){cm.textContent=msg},f)}else f()}
+document.getElementById('cp').onclick=function(){cp('Lien copié !')};
+document.getElementById('ig').onclick=function(){cp('Lien copié ! Colle-le dans ta story (autocollant Lien), ta bio ou un message Instagram.')};
+})();
+</script>
+</body>
+</html>
