@@ -1,0 +1,11 @@
+{
+  "name": "marche-noel",
+  "private": true,
+  "dependencies": {
+    "nodemailer": "10.6.4"
+  },
+  "devDependencies": {
+    "@netlify/functions": "6.1.2",
+    "@types/nodemailer": "8.0.2"
+  }
+}
