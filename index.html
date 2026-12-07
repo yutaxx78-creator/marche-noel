@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Marché de Noël du lycée Le Renouveau, jeudi 10 décembre</title>
-<meta name="description" content="Jeudi 10 décembre, de 10 h à 19 h, au lycée Le Renouveau à Saint-Genest-Lerpt : sablés de Noël à personnaliser sur place. 1,50 € le sablé, 6 € les 4.">
+<meta name="description" content="Réserve en ligne 4 sablés de Noël personnalisés pour 6 €. Retrait et paiement le jeudi 10 décembre, de 10 h à 19 h, au lycée Le Renouveau à Saint-Genest-Lerpt.">
 <meta property="og:title" content="Marché de Noël du lycée Le Renouveau">
 <meta property="og:description" content="Jeudi 10 décembre, 10 h à 19 h. Sablés de Noël à personnaliser : 1,50 € le sablé, 6 € les 4.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,6 +97,37 @@ button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}.btn[hidden]{dis
 .slot{aspect-ratio:1;border-radius:16px;border:2px dashed var(--line);display:grid;place-items:center;background:transparent;padding:6px}
 button.slot{cursor:pointer;border:1.5px solid var(--line);background:var(--bg);box-shadow:0 8px 14px -8px rgba(0,0,0,.35)}.slot svg{width:100%;height:auto}
 #pk{margin:0;color:var(--mut)}.btn:disabled{opacity:.5;cursor:default;transform:none}#add{justify-self:start}
+.pack-counter{padding:1.2rem;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:18px;background:var(--bg);display:grid;gap:.95rem}
+.pack-heading,.checkout-total{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+.pack-heading h3{font:800 1.35rem var(--serif);margin:0}.pack-heading span{font-weight:700;white-space:nowrap}
+.slot{color:var(--mut);font:800 1rem var(--serif)}
+button.slot:hover{border-color:var(--cran)}
+#reserve{justify-content:center}
+.checkout{margin:auto;padding:0;border:1px solid var(--line);border-radius:24px;background:var(--surf);color:var(--fg);width:min(52rem,calc(100% - 1.5rem));max-width:none;max-height:calc(100dvh - 1.5rem);box-shadow:0 28px 90px #08181066;overscroll-behavior:contain}
+.checkout::backdrop{background:#081810aa;backdrop-filter:blur(5px)}
+.checkout-grid{display:grid;grid-template-columns:1fr 1.12fr}
+.checkout-grid[hidden]{display:none}
+.checkout-summary,.checkout-details,.checkout-confirmation{padding:clamp(1.25rem,4vw,2rem)}
+.checkout-summary{background:var(--pine);color:var(--snow)}
+.checkout-kicker{margin:0 0 .4rem;color:var(--mut);font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.checkout-summary .checkout-kicker{color:var(--gold)}
+.checkout h2{font-size:clamp(1.9rem,5vw,2.65rem);max-width:none}
+.checkout-cookies{list-style:none;padding:0;margin:1rem 0}
+.checkout-cookies li{display:grid;grid-template-columns:2.65rem 1fr;align-items:center;gap:.65rem;padding:.55rem 0;border-bottom:1px solid #ffffff30}
+.checkout-cookies svg{display:block;width:100%;height:auto}.checkout-cookies strong,.checkout-cookies span{display:block}
+.checkout-cookies span{font-size:.85rem;color:#d6e6dc;overflow-wrap:anywhere}
+.checkout-total{margin:0}.checkout-total strong{color:var(--gold);font:800 1.7rem var(--serif);white-space:nowrap}
+.checkout-pickup{margin:.75rem 0 1.2rem;color:var(--mut)}
+.checkout-form{display:grid;gap:.8rem}.checkout-form label{display:grid;gap:.25rem;font-weight:700}
+.checkout-form input:not([type="hidden"]){min-width:0;width:100%;min-height:48px;padding:0 .8rem;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit;font-weight:400}
+.checkout-form .btn{justify-content:center}
+.checkout-note,.checkout-error{font-size:.9rem;margin:0}.checkout-note{color:var(--mut)}
+.checkout-error:not(:empty){padding:.55rem .7rem;border:1px solid var(--cran);border-radius:8px}
+.checkout-error:empty{margin-top:-.8rem}
+.checkout-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.checkout-confirmation{max-width:38rem;margin:auto;padding-block:clamp(1.5rem,6vw,3rem)}
+.checkout-reference{display:inline-block;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:.5rem .8rem;font-weight:800;letter-spacing:.06em;overflow-wrap:anywhere;user-select:all}
+@media(max-width:620px){.checkout-grid{grid-template-columns:1fr}}
 .share{margin-top:3rem;max-width:680px}.share h3{font-size:1.5rem}.share .row{margin-top:1rem}
 .share input{font:inherit;color:var(--fg);width:100%;min-height:48px;padding:0 1rem;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);margin-top:.9rem}
 a.ob{display:inline-flex;align-items:center;text-decoration:none}#cpm{color:var(--mut);margin:.6rem 0 0;min-height:1.6em}
@@ -125,7 +156,7 @@ a.ob{display:inline-flex;align-items:center;text-decoration:none}#cpm{color:var(
       <p class="date">Jeudi 10 décembre, de 10 h à 19 h</p>
       <p class="lead">Marché de Noël du lycée Le Renouveau, à Saint-Genest-Lerpt. Des sablés à emporter ou à personnaliser sur place, 1,50 € le sablé, 6 € les 4.</p>
       <p class="count" id="count"></p>
-      <div class="cta"><a class="btn" href="#atelier">Dessiner mon sablé</a><a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=March%C3%A9+de+No%C3%ABl+du+lyc%C3%A9e+Le+Renouveau&amp;dates=20261210T100000/20261210T190000&amp;ctz=Europe/Paris&amp;location=Lyc%C3%A9e+Le+Renouveau,+Saint-Genest-Lerpt" target="_blank" rel="noopener">Ajouter à mon agenda</a></div>
+      <div class="cta"><a class="btn" href="#atelier">Composer mon pack · 6 €</a><a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=March%C3%A9+de+No%C3%ABl+du+lyc%C3%A9e+Le+Renouveau&amp;dates=20261210T100000/20261210T190000&amp;ctz=Europe/Paris&amp;location=Lyc%C3%A9e+Le+Renouveau,+Saint-Genest-Lerpt" target="_blank" rel="noopener">Ajouter à mon agenda</a></div>
     </div>
     <div id="hc"></div>
   </div>
@@ -158,7 +189,7 @@ a.ob{display:inline-flex;align-items:center;text-decoration:none}#cpm{color:var(
     <div class="pr">
       <div class="ch"><b>1,50 €</b><span>1 sablé</span></div>
       <div class="ch"><b>3 €</b><span>2 sablés</span></div>
-      <a class="pack" href="#atelier"><b>6 €</b><span>le pack de 4 sablés</span><em>Compose le tien dans l’atelier</em></a>
+      <a class="pack" href="#atelier"><b>6 €</b><span>le pack de 4 sablés</span><em>Compose et réserve ton pack en ligne</em></a>
     </div>
   </div>
 </section>
@@ -185,12 +216,56 @@ a.ob{display:inline-flex;align-items:center;text-decoration:none}#cpm{color:var(
         <div><h3>Décors</h3><div class="row" id="tops"></div></div>
         <div><h3>Ton message</h3><input id="msg" maxlength="10" value="Noël" aria-label="Message sur le sablé, 10 caractères maximum" autocomplete="off"></div>
         <p id="sum"></p>
-        <button class="btn" id="add">Ajouter à mon pack</button>
-        <div id="pack"></div><p id="pk"></p>
+        <button class="btn" id="add" type="button">Ajouter à mon pack</button>
+        <div class="pack-counter" role="group" aria-labelledby="pack-title">
+          <div class="pack-heading"><h3 id="pack-title">Mon pack de 4</h3><span>6 €</span></div>
+          <div id="pack"></div>
+          <p id="pk" role="status"></p>
+          <button class="btn" id="reserve" type="button" aria-haspopup="dialog" hidden>Réserver mon pack</button>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
+<dialog class="checkout" id="checkout" aria-labelledby="checkout-title">
+  <div class="checkout-grid" id="checkout-order">
+    <div class="checkout-summary">
+      <p class="checkout-kicker">Le marché de Noël</p>
+      <h2 id="checkout-title" tabindex="-1" autofocus>Ton pack de 4</h2>
+      <ol class="checkout-cookies" id="checkout-cookies"></ol>
+      <p class="checkout-total"><span>À régler au stand</span><strong>6 €</strong></p>
+    </div>
+    <div class="checkout-details">
+      <h3>Réserver le retrait</h3>
+      <p class="checkout-pickup"><strong>Jeudi 10 décembre 2026, de 10 h à 19 h</strong><br>Lycée Le Renouveau, Saint-Genest-Lerpt</p>
+      <form class="checkout-form" id="reservation-form" name="reservation-sables" method="post" action="/" data-netlify="true" netlify-honeypot="verification">
+        <input type="hidden" name="form-name" value="reservation-sables">
+        <p hidden><label>Laisse ce champ vide <input name="verification" tabindex="-1" autocomplete="off"></label></p>
+        <input type="hidden" name="reservation-source" value="marche-noel-sables">
+        <input type="hidden" name="reference">
+        <input type="hidden" name="sable-1">
+        <input type="hidden" name="sable-2">
+        <input type="hidden" name="sable-3">
+        <input type="hidden" name="sable-4">
+        <label>Nom pour le retrait <input name="name" autocomplete="name" maxlength="100" pattern=".*\S.*" required></label>
+        <label>Adresse e-mail <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <p class="checkout-note">L’e-mail sert à te contacter au sujet de ta réservation. Aucun paiement en ligne.</p>
+        <p class="checkout-error" id="checkout-error" role="alert"></p>
+        <button class="btn" id="submit-reservation" type="submit">Confirmer ma réservation</button>
+      </form>
+      <div class="checkout-actions"><button class="ob" id="edit-pack" type="button">Modifier mon pack</button></div>
+    </div>
+  </div>
+  <div class="checkout-confirmation" id="checkout-confirmation" hidden>
+    <p class="checkout-kicker">Réservation confirmée</p>
+    <h2 id="confirmation-title" tabindex="-1">Ton pack est réservé !</h2>
+    <p>Garde cette référence et présente-la au stand pour retirer tes quatre sablés.</p>
+    <strong class="checkout-reference" id="reservation-reference"></strong>
+    <p class="checkout-pickup"><strong>Jeudi 10 décembre 2026, de 10 h à 19 h</strong><br>Lycée Le Renouveau, Saint-Genest-Lerpt<br>Montant à régler sur place : <strong>6 €</strong></p>
+    <button class="btn" id="finish-reservation" type="button">Terminer</button>
+  </div>
+</dialog>
 
 <section id="infos" class="sheet">
   <div class="wrap">
@@ -255,16 +330,108 @@ function mk(box,items,key,sw){var el=document.getElementById(box);Object.keys(it
 mk('shapes',NM,'shape');mk('borders',BD,'border');mk('tops',TP,'top');mk('inks',IN,'ink',1);
 mk('doughs',DO.map(function(d){return d[2]}),'dough');
 function press(box,key){[].forEach.call(document.querySelectorAll('#'+box+' button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.k)===String(st[key]))})}
+function cookieDetails(option){
+ return 'Pâte '+DO[option.dough][2].toLowerCase()+' · Glaçage '+IN[option.ink][1].toLowerCase()+' · Bordure '+BD[option.border].toLowerCase()+' · Décors : '+TP[option.top].toLowerCase()+(option.text?' · « '+option.text+' »':' · Sans message');
+}
 function draw(){
  var o=Object.assign({},st);stage.innerHTML=fixed(cookie(o));
- sum.textContent=NM[st.shape]+', pâte '+DO[st.dough][2].toLowerCase()+', glaçage '+IN[st.ink][1].toLowerCase()+', bordure '+BD[st.border].toLowerCase()+', décors : '+TP[st.top].toLowerCase()+(st.text?', « '+st.text+' ».':', sans message.');
+ sum.textContent=NM[st.shape]+' · '+cookieDetails(st);
  press('shapes','shape');press('doughs','dough');press('inks','ink');press('borders','border');press('tops','top');
 }
 document.getElementById('msg').addEventListener('input',function(e){st.text=e.target.value;draw()});draw();
-var pack=[],tray=document.getElementById('pack'),pk=document.getElementById('pk'),add=document.getElementById('add');
-function rp(){tray.innerHTML='';for(var i=0;i<4;i++){var o=pack[i],el;if(o){el=document.createElement('button');el.className='slot';el.setAttribute('aria-label','Retirer ce sablé du pack');el.innerHTML=fixed(cookie(o));(function(j){el.onclick=function(){pack.splice(j,1);rp()}})(i)}else{el=document.createElement('span');el.className='slot'}tray.appendChild(el)}
-var n=pack.length;add.disabled=n>=4;pk.textContent=n===0?'Compose ton pack de 4 sablés : 6 €.':n<4?n+' sur 4. Encore '+(4-n)+' pour le pack à 6 €.':'Ton pack est prêt : 4 sablés pour 6 €. Montre-le au stand le 10 décembre !'}
-add.onclick=function(){if(pack.length<4){pack.push(Object.assign({},st));rp()}};rp();
+var pack=[],tray=document.getElementById('pack'),pk=document.getElementById('pk'),add=document.getElementById('add'),reserve=document.getElementById('reserve');
+var checkout=document.getElementById('checkout'),order=document.getElementById('checkout-order'),confirmation=document.getElementById('checkout-confirmation');
+var reservationForm=document.getElementById('reservation-form'),checkoutCookies=document.getElementById('checkout-cookies'),checkoutError=document.getElementById('checkout-error');
+var submitReservation=document.getElementById('submit-reservation'),editPack=document.getElementById('edit-pack'),reference='',submitting=false;
+function renderPack(){
+ var count=pack.length;
+ tray.replaceChildren();
+ for(let index=0;index<4;index++){
+  var option=pack[index],slot=document.createElement(option?'button':'span');
+  slot.className='slot';
+  if(option){
+   slot.type='button';
+   slot.title='Retirer le sablé '+(index+1)+' ('+NM[option.shape]+')';
+   slot.setAttribute('aria-label',slot.title);
+   slot.innerHTML=fixed(cookie(option));
+   slot.firstChild.setAttribute('aria-hidden','true');
+   slot.onclick=function(){pack.splice(index,1);reference='';renderPack();add.focus()};
+  }else{
+   slot.textContent=index+1;
+   slot.setAttribute('aria-hidden','true');
+  }
+  tray.appendChild(slot);
+ }
+ add.disabled=count===4;
+ reserve.hidden=count!==4;
+ pk.textContent=count===4?'4 sur 4. Ton pack est prêt à réserver.':'Sablés sélectionnés : '+count+' sur 4.';
+}
+add.onclick=function(){
+ if(pack.length===4)return;
+ pack.push(Object.assign({},st,{text:st.text.trim()}));
+ renderPack();
+ if(pack.length===4)reserve.focus();
+};
+renderPack();
+reserve.onclick=function(){
+ if(pack.length!==4)return;
+ if(!reference)reference='NOEL-'+crypto.randomUUID().replace(/-/g,'').slice(0,10).toUpperCase();
+ checkoutCookies.replaceChildren();
+ pack.forEach(function(option,index){
+  var item=document.createElement('li'),description=document.createElement('div');
+  var title=document.createElement('strong'),details=document.createElement('span');
+  title.textContent=(index+1)+'. '+NM[option.shape];
+  details.textContent=cookieDetails(option);
+  item.innerHTML=fixed(cookie(option));
+  item.firstChild.setAttribute('aria-hidden','true');
+  description.append(title,details);
+  item.appendChild(description);
+  checkoutCookies.appendChild(item);
+  reservationForm.elements.namedItem('sable-'+(index+1)).value=NM[option.shape]+' · '+details.textContent;
+ });
+ reservationForm.elements.namedItem('reference').value=reference;
+ checkoutError.textContent='';
+ confirmation.hidden=true;
+ order.hidden=false;
+ checkout.setAttribute('aria-labelledby','checkout-title');
+ checkout.showModal();
+};
+editPack.onclick=function(){checkout.close()};
+document.getElementById('finish-reservation').onclick=function(){checkout.close()};
+checkout.addEventListener('cancel',function(event){if(submitting)event.preventDefault()});
+checkout.addEventListener('close',function(){(pack.length===4?reserve:add).focus()});
+reservationForm.addEventListener('submit',async function(event){
+ event.preventDefault();
+ if(pack.length!==4||submitting)return;
+ submitting=true;
+ submitReservation.disabled=true;
+ editPack.disabled=true;
+ submitReservation.textContent='Envoi en cours…';
+ checkoutError.textContent='';
+ var formData=new FormData(reservationForm);
+ formData.set('name',formData.get('name').trim());
+ try{
+  var response=await fetch(reservationForm.action,{method:'POST',body:new URLSearchParams(formData),signal:AbortSignal.timeout(15000)});
+  if(!response.ok)throw new Error('Réservation non enregistrée');
+  document.getElementById('reservation-reference').textContent=reference;
+  reservationForm.reset();
+  pack.length=0;
+  reference='';
+  renderPack();
+  order.hidden=true;
+  confirmation.hidden=false;
+  checkout.setAttribute('aria-labelledby','confirmation-title');
+  document.getElementById('confirmation-title').focus();
+ }catch(error){
+  checkoutError.textContent='Impossible de confirmer ta réservation pour le moment. Ton pack est conservé : réessaie dans un instant.';
+ }finally{
+  submitting=false;
+  submitReservation.disabled=false;
+  editPack.disabled=false;
+  submitReservation.textContent='Confirmer ma réservation';
+  if(!order.hidden)submitReservation.focus();
+ }
+});
 var t=new Date(2026,11,10),n=new Date(),d=Math.round((t-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
 document.getElementById('count').textContent=d>1?'Plus que '+d+' jours.':d===1?'C’est demain !':d===0?'C’est aujourd’hui !':'Rendez-vous l’an prochain.';
 var sc=document.getElementById('sables'),shs=[].slice.call(document.querySelectorAll('.sh')),calm=matchMedia('(prefers-reduced-motion: reduce)').matches,tick=false;
